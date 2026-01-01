@@ -62,6 +62,8 @@ Merge
 
 👉 O fluxo completo está documentado internamente e pode evoluir conforme o coletivo amadurece.
 
+📘 Antes de contribuir, leia nosso👉[Fluxo Oficial de Trabalho](https://github.com/GrowDev-Org/.github/blob/main/FLUXO-DE-TRABALHO.md#-fluxo-oficial-de-trabalho--growdev)
+
 ---
 
 ## 📦 Repositórios importantes
